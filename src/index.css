@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --cv-logo-green: #708B26;
+  --cv-primary: #57661C;
+  --cv-primary-dark: #434F15;
+  --cv-primary-ink: #475416;
+  --cv-earth: #947534;
+  --cv-earth-dark: #745B26;
+  --cv-earth-soft: #F2EFE4;
+  --cv-accent: #E5B832;
+  --cv-dark-surface: #1E1D19;
+  --cv-dark-card: #2B2D24;
+  --cv-sage: #7E8668;
+  --cv-light-green: #C8D673;
+  --cv-sand: #F2EFE4;
+}
+
+@theme {
+  --font-display: "Alfa Slab One", Georgia, ui-serif, serif;
+  --font-sans: "Lato", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F8F7F2;
+    color: #1E1D19;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(circle at 12% 16%, rgba(112, 139, 38, 0.20) 0%, transparent 46%),
+    radial-gradient(circle at 88% 82%, rgba(229, 184, 50, 0.14) 0%, transparent 48%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.025) 0%, transparent 55%);
+}
